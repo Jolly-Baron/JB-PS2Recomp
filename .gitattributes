@@ -1,0 +1,46 @@
+* text=auto eol=lf
+
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+
+# Bundled runtime is third-party prebuilt: no EOL normalization, no diff.
+runtime/** binary
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.gif binary
+*.ico binary
+
+*.iso binary
+*.bin binary
+*.cue binary
+*.img binary
+*.chd binary
+*.cso binary
+*.7z binary
+*.zip binary
+*.rar binary
+
+*.erx binary
+*.ps2 binary
+*.mcd binary
+*.mc2 binary
+*.sav binary
+*.state binary
+*.sstate binary
+*.dmp binary
+
+*.exe binary
+*.dll binary
+*.pyd binary
+*.wasm binary
+*.o binary
+*.obj binary
+*.a binary
+*.lib binary
+*.pdb binary
+*.exp binary
+*.ilk binary
